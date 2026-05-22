@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amalatohsure - Nigerian Traditional Food</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/x-icon"
+        href="https://scontent-lhr6-2.xx.fbcdn.net/v/t1.6435-9/52788193_286848965317176_2532380762888470528_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeGPvklFN0F_D4gGL9Mqnw8PlFh1pxm3--uUWHWnGbf76zhajsphk42wOB9OrtEY3DReosG5KWmkMIh3yb1R2vB4&_nc_ohc=2C6uII1_2TEQ7kNvwGI3XZ4&_nc_oc=AdrIDYr4dF3x_-E-9VL4ap7VQExM3W_CwTqzTkuHoXK7g8NduxEpPpb7l9ts3eTx2tY&_nc_zt=23&_nc_ht=scontent-lhr6-2.xx&_nc_gid=fG27AOWCbLP6mwNzRtjDFA&_nc_ss=7b2a8&oh=00_Af7--zjGDSHAODrbHpPP0zX08J1wEKEgPCVfppsBNf3cEQ&oe=6A368A92">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#d4af37',
+                            'gold-light': '#f4e4c1',
+                            clay: '#c9b896',
+                            text: '#fafafa',
+                            'text-secondary': '#e0e0e0',
+                            muted: '#b8b8b8',
+                            deeper: '#0d0d0d',
+                            brown: '#1a1a1a',
+                            warm: '#2a2a2a',
+                            ewedu: '#8bc34a',
+                            'ewedu-light': '#a5d657',
+                            'gold-pale': '#d4af37'
+                        }
+                    },
+                    fontFamily: {
+                        display: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"
+        class="fixed top-0 left-0 w-full h-[2px] bg-gradient-to-r from-brand-gold via-brand-gold-light to-brand-clay z-[60]">
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-3">
+            <div
+                class="nav-glass rounded-2xl px-4 sm:px-6 py-2.5 flex items-center justify-between shadow-lg shadow-black/5 border border-white/[0.08]">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-3 group flex-shrink-0">
+                    <div class="relative">
+                        <img src="https://scontent-lhr6-2.xx.fbcdn.net/v/t1.6435-9/52788193_286848965317176_2532380762888470528_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeGPvklFN0F_D4gGL9Mqnw8PlFh1pxm3--uUWHWnGbf76zhajsphk42wOB9OrtEY3DReosG5KWmkMIh3yb1R2vB4&_nc_ohc=2C6uII1_2TEQ7kNvwGI3XZ4&_nc_oc=AdrIDYr4dF3x_-E-9VL4ap7VQExM3W_CwTqzTkuHoXK7g8NduxEpPpb7l9ts3eTx2tY&_nc_zt=23&_nc_ht=scontent-lhr6-2.xx&_nc_gid=fG27AOWCbLP6mwNzRtjDFA&_nc_ss=7b2a8&oh=00_Af7--zjGDSHAODrbHpPP0zX08J1wEKEgPCVfppsBNf3cEQ&oe=6A368A92"
+                            alt="Amalatohsure Logo"
+                            class="w-9 h-9 rounded-xl object-cover ring-1 ring-brand-gold/20 group-hover:ring-brand-gold/50 transition-all duration-500 group-hover:scale-105">
+                        <div
+                            class="absolute -inset-0.5 rounded-xl bg-gradient-to-br from-brand-gold/30 to-brand-gold/0 opacity-0 group-hover:opacity-100 blur-sm transition-opacity duration-500 -z-10">
+                        </div>
+                    </div>
+                    <div class="hidden sm:flex flex-col">
+                        <span
+                            class="font-display font-bold text-brand-text text-[0.8rem] leading-tight tracking-wide">Amalatohsure</span>
+                        <span class="text-[0.6rem] text-brand-muted/60 tracking-widest uppercase">Kitchen</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-0.5 flex-1 justify-center">
+                    <a href="#meals"
+                        class="nav-link relative px-4 py-2 text-[0.8rem] font-medium text-brand-muted/80 hover:text-brand-gold transition-all duration-300 rounded-xl hover:bg-brand-gold/[0.06] overflow-hidden group">
+                        <span class="relative z-10">Meals</span>
+                        <div
+                            class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-[2px] bg-brand-gold/60 rounded-full group-hover:w-5 transition-all duration-300">
+                        </div>
+                    </a>
+                    <a href="#catering"
+                        class="nav-link relative px-4 py-2 text-[0.8rem] font-medium text-brand-muted/80 hover:text-brand-gold transition-all duration-300 rounded-xl hover:bg-brand-gold/[0.06] overflow-hidden group">
+                        <span class="relative z-10">Catering</span>
+                        <div
+                            class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-[2px] bg-brand-gold/60 rounded-full group-hover:w-5 transition-all duration-300">
+                        </div>
+                    </a>
+                    <a href="#delivery"
+                        class="nav-link relative px-4 py-2 text-[0.8rem] font-medium text-brand-muted/80 hover:text-brand-gold transition-all duration-300 rounded-xl hover:bg-brand-gold/[0.06] overflow-hidden group">
+                        <span class="relative z-10">Delivery</span>
+                        <div
+                            class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-[2px] bg-brand-gold/60 rounded-full group-hover:w-5 transition-all duration-300">
+                        </div>
+                    </a>
+                    <a href="#gallery"
+                        class="nav-link relative px-4 py-2 text-[0.8rem] font-medium text-brand-muted/80 hover:text-brand-gold transition-all duration-300 rounded-xl hover:bg-brand-gold/[0.06] overflow-hidden group">
+                        <span class="relative z-10">Gallery</span>
+                        <div
+                            class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-[2px] bg-brand-gold/60 rounded-full group-hover:w-5 transition-all duration-300">
+                        </div>
+                    </a>
+                    <a href="#training"
+                        class="nav-link relative px-4 py-2 text-[0.8rem] font-medium text-brand-muted/80 hover:text-brand-gold transition-all duration-300 rounded-xl hover:bg-brand-gold/[0.06] overflow-hidden group">
+                        <span class="relative z-10">Training</span>
+                        <div
+                            class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-[2px] bg-brand-gold/60 rounded-full group-hover:w-5 transition-all duration-300">
+                        </div>
+                    </a>
+                    <a href="#contact"
+                        class="nav-link relative px-4 py-2 text-[0.8rem] font-medium text-brand-muted/80 hover:text-brand-gold transition-all duration-300 rounded-xl hover:bg-brand-gold/[0.06] overflow-hidden group">
+                        <span class="relative z-10">Contact</span>
+                        <div
+                            class="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-[2px] bg-brand-gold/60 rounded-full group-hover:w-5 transition-all duration-300">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Right Actions -->
+                <div class="flex items-center gap-2">
+                    <a href="https://wa.me/2348090817018"
+                        class="hidden sm:inline-flex items-center gap-2 bg-brand-gold text-brand-deeper text-[0.75rem] font-bold px-5 py-2.5 rounded-xl relative group overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-brand-gold/25 hover:scale-[1.02] active:scale-[0.98]">
+                        <span class="relative z-10 flex items-center gap-2">
+                            <i data-lucide="shopping-bag" class="w-3.5 h-3.5"></i>
+                            Order Now
+                        </span>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700">
+                        </div>
+                    </a>
+
+                    <button id="mobile-toggle"
+                        class="lg:hidden w-10 h-10 flex items-center justify-center rounded-xl bg-white/[0.04] border border-white/[0.06] text-brand-gold/70 hover:text-brand-gold hover:bg-brand-gold/[0.08] hover:border-brand-gold/20 transition-all duration-300">
+                        <i data-lucide="menu" class="w-[1.125rem] h-[1.125rem]"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+        class="mobile-menu fixed inset-0 z-[55] bg-brand-deeper/[0.97] backdrop-blur-2xl flex flex-col translate-y-full transition-transform duration-[400ms] ease-[cubic-bezier(0.16,1,0.3,1)]">
+
+        <!-- Mobile Header -->
+        <div class="flex items-center justify-between px-5 pt-4 pb-3">
+            <a href="#" class="flex items-center gap-3 group">
+                <img src="https://scontent-lhr6-2.xx.fbcdn.net/v/t1.6435-9/52788193_286848965317176_2532380762888470528_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeGPvklFN0F_D4gGL9Mqnw8PlFh1pxm3--uUWHWnGbf76zhajsphk42wOB9OrtEY3DReosG5KWmkMIh3yb1R2vB4&_nc_ohc=2C6uII1_2TEQ7kNvwGI3XZ4&_nc_oc=AdrIDYr4dF3x_-E-9VL4ap7VQExM3W_CwTqzTkuHoXK7g8NduxEpPpb7l9ts3eTx2tY&_nc_zt=23&_nc_ht=scontent-lhr6-2.xx&_nc_gid=fG27AOWCbLP6mwNzRtjDFA&_nc_ss=7b2a8&oh=00_Af7--zjGDSHAODrbHpPP0zX08J1wEKEgPCVfppsBNf3cEQ&oe=6A368A92"
+                    alt="Amalatohsure Logo" class="w-8 h-8 rounded-xl object-cover ring-1 ring-brand-gold/20">
+                <div class="flex flex-col">
+                    <span class="font-display font-bold text-brand-text text-sm leading-tight">Amalatohsure</span>
+                    <span class="text-[0.55rem] text-brand-muted/50 tracking-widest uppercase">Kitchen</span>
+                </div>
+            </a>
+            <button id="mobile-close"
+                class="w-10 h-10 flex items-center justify-center rounded-xl bg-white/[0.04] border border-white/[0.06] text-brand-muted hover:text-brand-gold hover:bg-brand-gold/[0.08] hover:border-brand-gold/20 transition-all duration-300">
+                <i data-lucide="x" class="w-[1.125rem] h-[1.125rem]"></i>
+            </button>
+        </div>
+
+        <!-- Divider -->
+        <div class="mx-5 h-px bg-gradient-to-r from-transparent via-brand-gold/15 to-transparent"></div>
+
+        <!-- Mobile Links -->
+        <div class="flex-1 flex flex-col justify-start px-3 pt-6 pb-4 gap-0.5 overflow-y-auto">
+            <a href="#meals"
+                class="mobile-link opacity-0 translate-x-4 px-4 py-3.5 text-[1.1rem] font-display font-medium text-brand-text/80 hover:text-brand-gold hover:bg-brand-gold/[0.04] transition-all duration-300 rounded-xl flex items-center gap-3 group">
+                <span
+                    class="w-8 h-8 flex items-center justify-center rounded-lg bg-brand-gold/[0.06] text-brand-gold/60 group-hover:text-brand-gold group-hover:bg-brand-gold/10 transition-all duration-300">
+                    <i data-lucide="utensils" class="w-4 h-4"></i>
+                </span>
+                Meals
+            </a>
+            <a href="#catering"
+                class="mobile-link opacity-0 translate-x-4 px-4 py-3.5 text-[1.1rem] font-display font-medium text-brand-text/80 hover:text-brand-gold hover:bg-brand-gold/[0.04] transition-all duration-300 rounded-xl flex items-center gap-3 group">
+                <span
+                    class="w-8 h-8 flex items-center justify-center rounded-lg bg-brand-gold/[0.06] text-brand-gold/60 group-hover:text-brand-gold group-hover:bg-brand-gold/10 transition-all duration-300">
+                    <i data-lucide="chef-hat" class="w-4 h-4"></i>
+                </span>
+                Catering
+            </a>
+            <a href="#delivery"
+                class="mobile-link opacity-0 translate-x-4 px-4 py-3.5 text-[1.1rem] font-display font-medium text-brand-text/80 hover:text-brand-gold hover:bg-brand-gold/[0.04] transition-all duration-300 rounded-xl flex items-center gap-3 group">
+                <span
+                    class="w-8 h-8 flex items-center justify-center rounded-lg bg-brand-gold/[0.06] text-brand-gold/60 group-hover:text-brand-gold group-hover:bg-brand-gold/10 transition-all duration-300">
+                    <i data-lucide="truck" class="w-4 h-4"></i>
+                </span>
+                Delivery
+            </a>
+            <a href="#gallery"
+                class="mobile-link opacity-0 translate-x-4 px-4 py-3.5 text-[1.1rem] font-display font-medium text-brand-text/80 hover:text-brand-gold hover:bg-brand-gold/[0.04] transition-all duration-300 rounded-xl flex items-center gap-3 group">
+                <span
+                    class="w-8 h-8 flex items-center justify-center rounded-lg bg-brand-gold/[0.06] text-brand-gold/60 group-hover:text-brand-gold group-hover:bg-brand-gold/10 transition-all duration-300">
+                    <i data-lucide="image" class="w-4 h-4"></i>
+                </span>
+                Gallery
+            </a>
+            <a href="#training"
+                class="mobile-link opacity-0 translate-x-4 px-4 py-3.5 text-[1.1rem] font-display font-medium text-brand-text/80 hover:text-brand-gold hover:bg-brand-gold/[0.04] transition-all duration-300 rounded-xl flex items-center gap-3 group">
+                <span
+                    class="w-8 h-8 flex items-center justify-center rounded-lg bg-brand-gold/[0.06] text-brand-gold/60 group-hover:text-brand-gold group-hover:bg-brand-gold/10 transition-all duration-300">
+                    <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                </span>
+                Training
+            </a>
+            <a href="#contact"
+                class="mobile-link opacity-0 translate-x-4 px-4 py-3.5 text-[1.1rem] font-display font-medium text-brand-text/80 hover:text-brand-gold hover:bg-brand-gold/[0.04] transition-all duration-300 rounded-xl flex items-center gap-3 group">
+                <span
+                    class="w-8 h-8 flex items-center justify-center rounded-lg bg-brand-gold/[0.06] text-brand-gold/60 group-hover:text-brand-gold group-hover:bg-brand-gold/10 transition-all duration-300">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                </span>
+                Contact
+            </a>
+        </div>
+
+        <!-- Mobile CTA -->
+        <div class="px-5 pb-6 pt-2">
+            <div class="h-px bg-gradient-to-r from-transparent via-brand-gold/15 to-transparent mb-5"></div>
+            <a href="https://wa.me/2348090817018"
+                class="mobile-link opacity-0 translate-y-4 w-full flex items-center justify-center gap-2.5 bg-brand-gold text-brand-deeper font-bold py-3.5 rounded-xl text-[0.95rem] relative group overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-brand-gold/25 active:scale-[0.98]">
+                <span class="relative z-10 flex items-center gap-2">
+                    <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                    Order Now
+                </span>
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700">
+                </div>
+            </a>
+            <p class="text-center text-brand-muted/40 text-[0.65rem] mt-3 tracking-wide">WhatsApp · Quick Response</p>
+        </div>
+    </div>
+
+    <!-- Lucide Icons Script -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0">
+            <img src="https://scontent-lhr8-2.xx.fbcdn.net/v/t39.30808-6/491167897_1222718673193875_1214787858973784875_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeGRaDZJiYB_R25o0rzZIFL6ed3e3Yaz9Ld53d7dhrP0t3lDyEEa94wI0GIPiREINPMVtu8Ml8tWEUNnAxVLx2BL&_nc_ohc=Wa6SqZPA0UEQ7kNvwFeYAkq&_nc_oc=AdoV6x2fkjERlHf7ZI6SsL4Xpu1csyaDkJlw3jpBTsblJAZydhxeLluiT4mfpfQdMmw&_nc_zt=23&_nc_ht=scontent-lhr8-2.xx&_nc_gid=CvDxfq75SJS84XP-n_Q-Gg&_nc_ss=7b2a8&oh=00_Af5Y6lAcMhOx6odEbD2yTmpDKoruDcwYfheaxaTZYvgfoQ&oe=6A14D88E"
+                alt="Traditional Nigerian Food" class="w-full h-full object-cover">
+            <div class="hero-gradient absolute inset-0"></div>
+            <div class="absolute inset-0 bg-brand-deeper/40"></div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 right-10 w-72 h-72 rounded-full bg-brand-gold/5 blur-[100px]"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 rounded-full bg-brand-clay/5 blur-[120px]"></div>
+
+        <!-- Content -->
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20 w-full">
+            <div class="max-w-3xl">
+                <!-- Headline -->
+                <h1
+                    class="animate-fadeUp delay-100 font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold leading-[0.95] tracking-tight mb-6">
+                    <span class="text-brand-text">Authentic</span><br>
+                    <span class="text-gradient-gold">Nigerian</span><br>
+                    <span class="text-brand-text">Taste</span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p
+                    class="animate-fadeUp delay-300 text-base sm:text-lg text-brand-muted max-w-xl leading-relaxed mb-10">
+                    Straight from Mama's kitchen to your plate — Pure Amala, Gbegiri, Ewedu wey go make your belle
+                    laugh. Authentic taste, luxury presentation. Chop better food abeg!
+                </p>
+
+                <!-- CTAs -->
+                <div class="animate-fadeUp delay-500 flex flex-wrap gap-4 mb-16">
+                    <a href="#order"
+                        class="btn-primary inline-flex items-center gap-2 text-brand-deeper font-semibold px-8 py-4 rounded-xl text-sm">
+                        <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                        Order Food
+                    </a>
+                    <a href="#catering"
+                        class="btn-secondary inline-flex items-center gap-2 text-brand-gold font-medium px-8 py-4 rounded-xl text-sm">
+                        <i data-lucide="calendar" class="w-4 h-4"></i>
+                        Book Catering
+                    </a>
+                </div>
+
+                <!-- Trust Stats -->
+                <div class="animate-fadeUp delay-700 grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <!-- Stat 1: Followers -->
+                    <div
+                        class="glass-effect-premium rounded-2xl p-6 sm:p-8 text-center group hover:scale-105 transition-transform duration-300">
+                        <div class="relative mb-4">
+                            <div class="text-4xl sm:text-5xl font-display font-bold text-brand-text counter-value"
+                                data-target="300">0</div>
+                            <div class="absolute -top-2 -right-2 w-3 h-3 rounded-full bg-brand-gold/60 animate-pulse">
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-center gap-2 mb-2">
+                            <i data-lucide="users" class="w-4 h-4 text-brand-gold"></i>
+                            <span class="text-xs text-brand-muted uppercase tracking-widest font-medium">K+
+                                Followers</span>
+                        </div>
+                        <p class="text-[11px] text-brand-muted/70 leading-relaxed">People wey follow our gram daily</p>
+                    </div>
+
+                    <!-- Stat 2: Events -->
+                    <div
+                        class="glass-effect-premium rounded-2xl p-6 sm:p-8 text-center group hover:scale-105 transition-transform duration-300">
+                        <div class="relative mb-4">
+                            <div class="text-4xl sm:text-5xl font-display font-bold text-brand-text counter-value"
+                                data-target="5000">0</div>
+                            <div
+                                class="absolute -top-2 -right-2 w-3 h-3 rounded-full bg-brand-ewedu-light/60 animate-pulse">
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-center gap-2 mb-2">
+                            <i data-lucide="party-popper" class="w-4 h-4 text-brand-ewedu-light"></i>
+                            <span
+                                class="text-xs text-brand-muted uppercase tracking-widest font-medium">Celebrations</span>
+                        </div>
+                        <p class="text-[11px] text-brand-muted/70 leading-relaxed">Owambes and events wey pass</p>
+                    </div>
+
+                    <!-- Stat 3: Years -->
+                    <div
+                        class="glass-effect-premium rounded-2xl p-6 sm:p-8 text-center group hover:scale-105 transition-transform duration-300">
+                        <div class="relative mb-4">
+                            <div class="text-4xl sm:text-5xl font-display font-bold text-brand-text counter-value"
+                                data-target="15">0</div>
+                            <div
+                                class="absolute -top-2 -right-2 w-3 h-3 rounded-full bg-brand-gold-pale/60 animate-pulse">
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-center gap-2 mb-2">
+                            <i data-lucide="calendar" class="w-4 h-4 text-brand-gold-pale"></i>
+                            <span class="text-xs text-brand-muted uppercase tracking-widest font-medium">Years
+                                Strong</span>
+                        </div>
+                        <p class="text-[11px] text-brand-muted/70 leading-relaxed">Years of tradition and quality</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="relative py-20 sm:py-28 overflow-hidden">
+        <div class="absolute inset-0 pattern-dots opacity-30"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-xs uppercase tracking-[0.2em] text-brand-gold font-medium">Trusted by Thousands</span>
+                <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-brand-text mt-4 tracking-tight">
+                    More Than Food.<br><span class="text-gradient-gold">It's a Lifestyle!</span></h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Instagram Card -->
+                <div
+                    class="reveal card-glass rounded-2xl p-8 text-center group hover:border-brand-gold/20 transition-all duration-500">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-500/20 to-pink-500/20 flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-500">
+                        <i data-lucide="instagram" class="w-6 h-6 text-pink-400"></i>
+                    </div>
+                    <div class="text-3xl font-display font-bold text-brand-text mb-2">300K+</div>
+                    <div class="text-sm text-brand-muted mb-4">Social Media Followers</div>
+                    <p class="text-xs text-brand-muted/70 leading-relaxed">Nigeria's premier food brand trusted by
+                        thousands. Our commitment to quality has earned the loyalty of food enthusiasts across the
+                        nation.</p>
+                </div>
+
+                <!-- Events Card -->
+                <div
+                    class="reveal delay-200 card-glass rounded-2xl p-8 text-center group hover:border-brand-gold/20 transition-all duration-500">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-brand-gold/10 flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-500">
+                        <i data-lucide="party-popper" class="w-6 h-6 text-brand-gold"></i>
+                    </div>
+                    <div class="text-3xl font-display font-bold text-brand-text mb-2">5,000+</div>
+                    <div class="text-sm text-brand-muted mb-4">Events & Celebrations</div>
+                    <p class="text-xs text-brand-muted/70 leading-relaxed">From intimate gatherings to grand
+                        celebrations across Lagos - we've been honored to cater for every special occasion imaginable.
+                    </p>
+                </div>
+
+                <!-- Ratings Card -->
+                <div
+                    class="reveal delay-400 card-glass rounded-2xl p-8 text-center group hover:border-brand-gold/20 transition-all duration-500">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-brand-ewedu/10 flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-500">
+                        <i data-lucide="star" class="w-6 h-6 text-brand-ewedu-light"></i>
+                    </div>
+                    <div class="text-3xl font-display font-bold text-brand-text mb-2">4.9/5</div>
+                    <div class="text-sm text-brand-muted mb-4">Customer Rating</div>
+                    <p class="text-xs text-brand-muted/70 leading-relaxed">Thousands of satisfied customers consistently
+                        praise our exceptional taste and quality. Every meal is prepared with pride and authenticity.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Brand Marquee -->
+            <div class="mt-16 reveal delay-300">
+                <div class="section-divider mb-8"></div>
+                <p class="text-center text-xs uppercase tracking-[0.2em] text-brand-muted/50 mb-6">Featured & Recognized
+                    By</p>
+                <div class="flex items-center justify-center flex-wrap gap-8 sm:gap-12 opacity-40">
+                    <span class="font-display text-lg text-brand-muted">Pulse Nigeria</span>
+                    <span class="font-display text-lg text-brand-muted">BellaNaija</span>
+                    <span class="font-display text-lg text-brand-muted">Guardian Life</span>
+                    <span class="font-display text-lg text-brand-muted">CNN Africa</span>
+                    <span class="font-display text-lg text-brand-muted">BBC Yoruba</span>
+                </div>
+                <div class="section-divider mt-8"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Meals Section -->
+    <section id="meals" class="relative py-20 sm:py-28 overflow-hidden">
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-brand-gold/3 blur-[150px]"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-14">
+                <div class="reveal">
+                    <span class="text-xs uppercase tracking-[0.2em] text-brand-gold font-medium">Authentic
+                        Cuisine</span>
+                    <h2
+                        class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-brand-text mt-3 tracking-tight">
+                        Our Signature<br><span class="text-gradient-gold">Dishes</span></h2>
+                </div>
+                <p class="reveal delay-200 text-sm text-brand-muted max-w-sm leading-relaxed">Every dish we prepare
+                    honors traditional recipes passed down through generations, crafted with passion and expertise to
+                    deliver exceptional quality.</p>
+            </div>
+
+            <!-- Meals Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- Amala -->
+                <div class="reveal meal-card group cursor-pointer">
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/5] bg-brand-brown">
+                        <img src="https://scontent-lhr8-2.xx.fbcdn.net/v/t39.30808-6/488450152_1211035144362228_475456276985636269_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHwlB4vBytwAYcxgNmG9rxjgmkQj5N01nCCaRCPk3TWcP5DYWYD4tHuu4RYVNaMHPi2YWGpp249Xn2mmW16nRe4&_nc_ohc=LZyPC5BKLmkQ7kNvwEvSafm&_nc_oc=AdpQCzeQNNqWJ1DsDgDQWOvj0iQSyU8mIQwuWmLNemtLHTdtGyyq1zsXOU19QaxlVes&_nc_zt=23&_nc_ht=scontent-lhr8-2.xx&_nc_gid=5SvoEwCVXetqFP-RprFJag&_nc_ss=7b2a8&oh=00_Af5ayt77-RxYfTal7ngGcqXGG1cqgJyBGCDPy0fC23Kuzg&oe=6A15430F"
+                            alt="Amala" class="meal-img w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-deeper via-transparent to-transparent">
+                        </div>
+                        <div class="meal-overlay absolute inset-0 bg-brand-gold/10"></div>
+                        <!-- Tag -->
+                        <div
+                            class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-gold/20 backdrop-blur-sm border border-brand-gold/20">
+                            <span
+                                class="text-[10px] uppercase tracking-wider text-brand-gold font-semibold">Bestseller</span>
+                        </div>
+                        <!-- Content -->
+                        <div class="absolute bottom-0 left-0 right-0 p-5">
+                            <h3 class="font-display text-xl font-semibold text-brand-text mb-1">Amala</h3>
+                            <p class="text-xs text-brand-muted leading-relaxed mb-3">Smooth and creamy, perfectly
+                                prepared - a true representation of Yoruba culinary excellence</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-brand-gold font-semibold text-sm">From ₦2,500</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gbegiri -->
+                <div class="reveal delay-100 meal-card group cursor-pointer">
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/5] bg-brand-brown">
+                        <img src="https://scontent-lhr8-2.xx.fbcdn.net/v/t39.30808-6/488450152_1211035144362228_475456276985636269_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHwlB4vBytwAYcxgNmG9rxjgmkQj5N01nCCaRCPk3TWcP5DYWYD4tHuu4RYVNaMHPi2YWGpp249Xn2mmW16nRe4&_nc_ohc=LZyPC5BKLmkQ7kNvwEvSafm&_nc_oc=AdpQCzeQNNqWJ1DsDgDQWOvj0iQSyU8mIQwuWmLNemtLHTdtGyyq1zsXOU19QaxlVes&_nc_zt=23&_nc_ht=scontent-lhr8-2.xx&_nc_gid=5SvoEwCVXetqFP-RprFJag&_nc_ss=7b2a8&oh=00_Af5ayt77-RxYfTal7ngGcqXGG1cqgJyBGCDPy0fC23Kuzg&oe=6A15430F"
+                            alt="Gbegiri" class="meal-img w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-deeper via-transparent to-transparent">
+                        </div>
+                        <div class="meal-overlay absolute inset-0 bg-brand-gold/10"></div>
+                        <div
+                            class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-ewedu/20 backdrop-blur-sm border border-brand-ewedu/20">
+                            <span
+                                class="text-[10px] uppercase tracking-wider text-brand-ewedu-light font-semibold">Signature</span>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5">
+                            <h3 class="font-display text-xl font-semibold text-brand-text mb-1">Gbegiri</h3>
+                            <p class="text-xs text-brand-muted leading-relaxed mb-3">Rich and creamy, the perfect
+                                complement to any staple for a complete meal</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-brand-gold font-semibold text-sm">From ₦2,000</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ewedu -->
+                <div class="reveal delay-200 meal-card group cursor-pointer">
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/5] bg-brand-brown">
+                        <img src="https://scontent-lhr8-2.xx.fbcdn.net/v/t39.30808-6/488450152_1211035144362228_475456276985636269_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHwlB4vBytwAYcxgNmG9rxjgmkQj5N01nCCaRCPk3TWcP5DYWYD4tHuu4RYVNaMHPi2YWGpp249Xn2mmW16nRe4&_nc_ohc=LZyPC5BKLmkQ7kNvwEvSafm&_nc_oc=AdpQCzeQNNqWJ1DsDgDQWOvj0iQSyU8mIQwuWmLNemtLHTdtGyyq1zsXOU19QaxlVes&_nc_zt=23&_nc_ht=scontent-lhr8-2.xx&_nc_gid=5SvoEwCVXetqFP-RprFJag&_nc_ss=7b2a8&oh=00_Af5ayt77-RxYfTal7ngGcqXGG1cqgJyBGCDPy0fC23Kuzg&oe=6A15430F"
+                            alt="Ewedu" class="meal-img w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-deeper via-transparent to-transparent">
+                        </div>
+                        <div class="meal-overlay absolute inset-0 bg-brand-gold/10"></div>
+                        <div
+                            class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-ewedu/20 backdrop-blur-sm border border-brand-ewedu/20">
+                            <span
+                                class="text-[10px] uppercase tracking-wider text-brand-ewedu-light font-semibold">Classic</span>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5">
+                            <h3 class="font-display text-xl font-semibold text-brand-text mb-1">Ewedu</h3>
+                            <p class="text-xs text-brand-muted leading-relaxed mb-3">Fresh and delicate, smooth and
+                                soothing - a refreshing addition to your meal</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-brand-gold font-semibold text-sm">From ₦1,500</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tuwo -->
+                <div class="reveal delay-300 meal-card group cursor-pointer">
+                    <div class="relative rounded-2xl overflow-hidden aspect-[4/5] bg-brand-brown">
+                        <img src="https://scontent-lhr8-2.xx.fbcdn.net/v/t39.30808-6/488450152_1211035144362228_475456276985636269_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHwlB4vBytwAYcxgNmG9rxjgmkQj5N01nCCaRCPk3TWcP5DYWYD4tHuu4RYVNaMHPi2YWGpp249Xn2mmW16nRe4&_nc_ohc=LZyPC5BKLmkQ7kNvwEvSafm&_nc_oc=AdpQCzeQNNqWJ1DsDgDQWOvj0iQSyU8mIQwuWmLNemtLHTdtGyyq1zsXOU19QaxlVes&_nc_zt=23&_nc_ht=scontent-lhr8-2.xx&_nc_gid=5SvoEwCVXetqFP-RprFJag&_nc_ss=7b2a8&oh=00_Af5ayt77-RxYfTal7ngGcqXGG1cqgJyBGCDPy0fC23Kuzg&oe=6A15430F"
+                            alt="Tuwo" class="meal-img w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-deeper via-transparent to-transparent">
+                        </div>
+                        <div class="meal-overlay absolute inset-0 bg-brand-gold/10"></div>
+                        <div
+                            class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-gold/20 backdrop-blur-sm border border-brand-gold/20">
+                            <span
+                                class="text-[10px] uppercase tracking-wider text-brand-gold font-semibold">Popular</span>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5">
+                            <h3 class="font-display text-xl font-semibold text-brand-text mb-1">Tuwo</h3>
+                            <p class="text-xs text-brand-muted leading-relaxed mb-3">A Northern specialty with a soft
+                                touch - pure comfort in every serving</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-brand-gold font-semibold text-sm">From ₦2,000</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Assorted Meats Row -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-5">
+                <!-- Assorted Meats -->
+                <div class="reveal meal-card group cursor-pointer">
+                    <div class="relative rounded-2xl overflow-hidden aspect-[16/9] bg-brand-brown">
+                        <img src="https://scontent-lhr8-2.xx.fbcdn.net/v/t39.30808-6/488450152_1211035144362228_475456276985636269_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHwlB4vBytwAYcxgNmG9rxjgmkQj5N01nCCaRCPk3TWcP5DYWYD4tHuu4RYVNaMHPi2YWGpp249Xn2mmW16nRe4&_nc_ohc=LZyPC5BKLmkQ7kNvwEvSafm&_nc_oc=AdpQCzeQNNqWJ1DsDgDQWOvj0iQSyU8mIQwuWmLNemtLHTdtGyyq1zsXOU19QaxlVes&_nc_zt=23&_nc_ht=scontent-lhr8-2.xx&_nc_gid=5SvoEwCVXetqFP-RprFJag&_nc_ss=7b2a8&oh=00_Af5ayt77-RxYfTal7ngGcqXGG1cqgJyBGCDPy0fC23Kuzg&oe=6A15430F"
+                            alt="Assorted Meats" class="meal-img w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-brand-deeper via-brand-deeper/30 to-transparent">
+                        </div>
+                        <div class="meal-overlay absolute inset-0 bg-brand-gold/10"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5 flex items-end justify-between">
+                            <div>
+                                <h3 class="font-display text-lg font-semibold text-brand-text">Premium Meat Selection
+                                </h3>
+                                <span class="text-brand-gold font-semibold text-sm">From ₦3,500</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Combow Platter -->
+                <div class="reveal delay-100 meal-card group cursor-pointer">
+                    <div class="relative rounded-2xl overflow-hidden aspect-[16/9] bg-brand-brown">
+                        <img src="https://scontent-lhr8-2.xx.fbcdn.net/v/t39.30808-6/488309620_1210384204427322_7088024451622733354_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEGQ92wuZy7h7SbQpLCaXTLmh101UGBnaGaHXTVQYGdoaevPYhuraArksqnY-oDL2kh-Nu5MVIMOhvJYzgMxjoK&_nc_ohc=i8nTY-I5dWEQ7kNvwFkW58y&_nc_oc=AdpfP6rlEoZkoBIFvsOxOGzU9YoG2wHCpQiVUFFPShIZnQO7ud1cReTZuQVnQvWaKEs&_nc_zt=23&_nc_ht=scontent-lhr8-2.xx&_nc_gid=Rmhv0pi5XULJkmDZp5bptg&_nc_ss=7b2a8&oh=00_Af4wY59DLTmfmnEVXaVwxVMYWPaMH9IR__umMOMzFztL-Q&oe=6A1550C1"
+                            alt="Combo Platter" class="meal-img w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-brand-deeper via-brand-deeper/30 to-transparent">
+                        </div>
+                        <div class="meal-overlay absolute inset-0 bg-brand-gold/10"></div>
+                        <div
+                            class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-gold/20 backdrop-blur-sm border border-brand-gold/20">
+                            <span class="text-[10px] uppercase tracking-wider text-brand-gold font-semibold">Value
+                                Combo</span>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5 flex items-end justify-between">
+                            <div>
+                                <h3 class="font-display text-lg font-semibold text-brand-text">Amala Royal Package</h3>
+                                <span class="text-brand-gold font-semibold text-sm">From ₦5,500</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Buka Special -->
+                <div class="reveal delay-200 meal-card group cursor-pointer">
+                    <div class="relative rounded-2xl overflow-hidden aspect-[16/9] bg-brand-brown">
+                        <img src="https://scontent-lhr8-2.xx.fbcdn.net/v/t39.30808-6/488309620_1210384204427322_7088024451622733354_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEGQ92wuZy7h7SbQpLCaXTLmh101UGBnaGaHXTVQYGdoaevPYhuraArksqnY-oDL2kh-Nu5MVIMOhvJYzgMxjoK&_nc_ohc=i8nTY-I5dWEQ7kNvwFkW58y&_nc_oc=AdpfP6rlEoZkoBIFvsOxOGzU9YoG2wHCpQiVUFFPShIZnQO7ud1cReTZuQVnQvWaKEs&_nc_zt=23&_nc_ht=scontent-lhr8-2.xx&_nc_gid=Rmhv0pi5XULJkmDZp5bptg&_nc_ss=7b2a8&oh=00_Af4wY59DLTmfmnEVXaVwxVMYWPaMH9IR__umMOMzFztL-Q&oe=6A1550C1"
+                            alt="Buka Special" class="meal-img w-full h-full object-cover">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-brand-deeper via-brand-deeper/30 to-transparent">
+                        </div>
+                        <div class="meal-overlay absolute inset-0 bg-brand-gold/10"></div>
+                        <div
+                            class="absolute top-4 left-4 px-3 py-1 rounded-full bg-brand-clay/30 backdrop-blur-sm border border-brand-clay/30">
+                            <span class="text-[10px] uppercase tracking-wider text-brand-gold-pale font-semibold">Buka
+                                Special</span>
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5 flex items-end justify-between">
+                            <div>
+                                <h3 class="font-display text-lg font-semibold text-brand-text">Full Buka Action</h3>
+                                <span class="text-brand-gold font-semibold text-sm">From ₦4,000</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View Full Menu -->
+            <div class="text-center mt-12 reveal">
+                <a href="#"
+                    class="btn-secondary inline-flex items-center gap-2 text-brand-gold font-medium px-8 py-3.5 rounded-xl text-sm">
+                    View Full Menu
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catering / Owambe Section -->
+    <section id="catering" class="relative py-20 sm:py-28 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-deeper via-brand-brown/20 to-brand-deeper"></div>
+        <div class="absolute bottom-0 left-0 w-[600px] h-[600px] rounded-full bg-brand-gold/3 blur-[150px]"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Image Side -->
+                <div class="reveal-left relative">
+                    <div class="relative rounded-3xl overflow-hidden aspect-[4/5] gold-glow">
+                        <img src="https://scontent-lhr8-2.xx.fbcdn.net/v/t39.30808-6/487728080_1210247231107686_177437802053646787_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEB2iVEMXe-gugA98zCkGXtpueGnIb_V6ym54achv9XrHV_QkRpBtxCNiqiUIDnn0C7Kui1dJ2fiei9F5ReEWtA&_nc_ohc=b8R4qtkYGeEQ7kNvwHVrz5s&_nc_oc=AdoTgnSNWk6u_38jIGlacFW2Ddo9h9XucbwnvtOTGF_8sCawiV_3CIRFR6wjK-lNDMI&_nc_zt=23&_nc_ht=scontent-lhr8-2.xx&_nc_gid=F-1hxcjF2Zm_OrIbBi08lw&_nc_ss=7b2a8&oh=00_Af6HYtFx-6hHIgkJ64gFVZ3K-PrAYw7iTGxbuMwJkchxhA&oe=6A155463"
+                            alt="Owambe Catering" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-deeper/60 to-transparent"></div>
+                    </div>
+                    <!-- Floating Stats Card -->
+                    <div class="absolute -bottom-6 -right-4 sm:right-6 card-glass rounded-2xl p-5 gold-glow">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-brand-gold/20 flex items-center justify-center">
+                                <i data-lucide="trophy" class="w-5 h-5 text-brand-gold"></i>
+                            </div>
+                            <div>
+                                <div class="text-xl font-display font-bold text-brand-text">5,000+</div>
+                                <div class="text-[10px] uppercase tracking-wider text-brand-muted">Events Served</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Decorative corner -->
+                    <div
+                        class="absolute -top-3 -left-3 w-16 h-16 border-t-2 border-l-2 border-brand-gold/30 rounded-tl-3xl">
+                    </div>
+                </div>
+
+                <!-- Content Side -->
+                <div class="reveal-right">
+                    <span class="text-xs uppercase tracking-[0.2em] text-brand-gold font-medium">Event Catering</span>
+                    <h2
+                        class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-brand-text mt-4 mb-6 tracking-tight">
+                        Leave It to Us.<br><span class="text-gradient-gold">We'll Celebrate Perfectly!</span>
+                    </h2>
+                    <p class="text-sm text-brand-muted leading-relaxed mb-8">
+                        From intimate gatherings to large celebrations - we bring premium food and royal service that
+                        impresses your guests and creates lasting memories!
+                    </p>
+
+                    <!-- Features -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-brand-gold/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-4 h-4 text-brand-gold"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-medium text-brand-text">White Wedding</div>
+                                <div class="text-xs text-brand-muted mt-0.5">Any Size, Any Scale</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-brand-gold/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-4 h-4 text-brand-gold"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-medium text-brand-text">Naming Ceremony</div>
+                                <div class="text-xs text-brand-muted mt-0.5">Honoring Tradition</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-brand-gold/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-4 h-4 text-brand-gold"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-medium text-brand-text">Burying Ceremony</div>
+                                <div class="text-xs text-brand-muted mt-0.5">Rest with dignity</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-brand-gold/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-4 h-4 text-brand-gold"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-medium text-brand-text">Work Function</div>
+                                <div class="text-xs text-brand-muted mt-0.5">Impress Your Colleagues</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-brand-gold/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-4 h-4 text-brand-gold"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-medium text-brand-text">Birthday Bash</div>
+                                <div class="text-xs text-brand-muted mt-0.5">Make Your Day Unforgettable</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-lg bg-brand-gold/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-4 h-4 text-brand-gold"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-medium text-brand-text">Your Own Design</div>
+                                <div class="text-xs text-brand-muted mt-0.5">Tell us what you want</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#"
+                            class="btn-primary inline-flex items-center gap-2 text-brand-deeper font-semibold px-8 py-4 rounded-xl text-sm">
+                            <i data-lucide="calendar" class="w-4 h-4"></i>
+                            Book Catering
+                        </a>
+                        <a href="#"
+                            class="btn-secondary inline-flex items-center gap-2 text-brand-gold font-medium px-8 py-4 rounded-xl text-sm">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                            Call to Discuss
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="relative py-20 sm:py-28 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-deeper via-brand-brown/10 to-brand-deeper"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header -->
+            <div class="text-center mb-14 reveal">
+                <span class="text-xs uppercase tracking-[0.2em] text-brand-gold font-medium">See All Our Work</span>
+                <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-brand-text mt-4 tracking-tight">
+                    Picture <span class="text-gradient-gold">Gallery</span></h2>
+                <p class="text-sm text-brand-muted mt-4 max-w-md mx-auto">Every plate beautifully presented, every event
+                    impeccably executed. See our work in action!</p>
+            </div>
+
+            <!-- Editorial Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+                <!-- Large image -->
+                <div
+                    class="reveal col-span-2 row-span-2 gallery-item relative rounded-2xl overflow-hidden aspect-square cursor-pointer">
+                    <img src="https://scontent-lhr6-1.xx.fbcdn.net/v/t39.30808-6/488773653_1210091637789912_8376330337055171145_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeG778fJ4fS9YxXB_04rturkxL8QxBzJ1a3EvxDEHMnVrfhJ42DV7vIlHGnKD7T3uUvUH4poK1UHdqEZf3mIXy4r&_nc_ohc=v2QGMVupRkgQ7kNvwE7SMFb&_nc_oc=AdrbmWBzlSUxnUExGDCTdw9mMNL7mhx5oF00jFHTeYDOA-Dz7aJKuTdtZe5q9SiqT54&_nc_zt=23&_nc_ht=scontent-lhr6-1.xx&_nc_gid=jD1xrF4ufe9Nif4gXWu51g&_nc_ss=7b2a8&oh=00_Af6b0iB2Q7v6XXK2QWKSFxBahu0y3m1tuIqk8ctklljZYw&oe=6A15452D"
+                        alt="Food Spread" class="w-full h-full object-cover">
+                    <div class="gallery-overlay absolute inset-0 bg-brand-gold/10 flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 rounded-full bg-brand-gold/20 backdrop-blur-sm flex items-center justify-center">
+                            <i data-lucide="maximize-2" class="w-5 h-5 text-brand-gold"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Small images -->
+                <div
+                    class="reveal delay-100 gallery-item relative rounded-2xl overflow-hidden aspect-square cursor-pointer">
+                    <img src="https://scontent-lhr6-2.xx.fbcdn.net/v/t39.30808-6/488538713_1210021911130218_1692017093856754931_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFjMmBlp55STaumcyE-0YuIZf9CrHzi5GVl_0KsfOLkZemK15XwtpL_1m_4gKAlahBcU8OMfG4IxHwzY0mxyl3d&_nc_ohc=SuKyMBunWeEQ7kNvwEtS9r5&_nc_oc=AdoWnSCYkGbSodGEhN_YCbD0gTev3LnoIkt0NpGJI3NVeje0GgkYNEHoywaQDjaewWM&_nc_zt=23&_nc_ht=scontent-lhr6-2.xx&_nc_gid=KrFHTojgU_rvncQ5jPdOtg&_nc_ss=7b2a8&oh=00_Af7GTpTjQtY3-Z2qp61e0t6B18JLDLM9QrP170EBn6At_A&oe=6A154C09"
+                        alt="Amala Presentation" class="w-full h-full object-cover">
+                    <div class="gallery-overlay absolute inset-0 bg-brand-gold/10 flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 rounded-full bg-brand-gold/20 backdrop-blur-sm flex items-center justify-center">
+                            <i data-lucide="maximize-2" class="w-5 h-5 text-brand-gold"></i>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="reveal delay-200 gallery-item relative rounded-2xl overflow-hidden aspect-square cursor-pointer">
+                    <img src="https://scontent-lhr6-1.xx.fbcdn.net/v/t39.30808-6/487506367_1209380051194404_954669442914925388_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFRLsjNlOUGJrHiaNv29LTFYA5zbNUw7iRgDnNs1TDuJE7sR4bGuHtZQX2wNfUuAvyIDUyQeXQ4IzkaC6wXwFi0&_nc_ohc=RkxSeBTka1IQ7kNvwGcWlqD&_nc_oc=AdqHvaWob31isnSqKge4Y_zs3RSzODwrOSnKFhH9j-zgVh1ZK3rL8A5K-IGKIPE3UFo&_nc_zt=23&_nc_ht=scontent-lhr6-1.xx&_nc_gid=h0nXGu8cvruGWowGAtWLxQ&_nc_ss=7b2a8&oh=00_Af4D3yooQFk1przVgM6AdPpIhes3IV5TwEMIWb3TyeomgA&oe=6A15446C"
+                        alt="Owambe Setup" class="w-full h-full object-cover">
+                    <div class="gallery-overlay absolute inset-0 bg-brand-gold/10 flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 rounded-full bg-brand-gold/20 backdrop-blur-sm flex items-center justify-center">
+                            <i data-lucide="maximize-2" class="w-5 h-5 text-brand-gold"></i>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="reveal delay-300 gallery-item relative rounded-2xl overflow-hidden aspect-square cursor-pointer">
+                    <img src="https://scontent-lhr8-2.xx.fbcdn.net/v/t39.30808-6/488587696_1210237977775278_3679011391532511179_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHCaloeeAqt8upoc67myl7YLW4PAnodGYktbg8Ceh0ZifveSjgQWCSlBFnqSpISHQhE2hi5g3zlLq32lmjCYa78&_nc_ohc=WXLAjWocmO4Q7kNvwE4bkHL&_nc_oc=Adrpbo7RvHIv5E9exQ3P-0SKq6FaCgUGyN1VbyH57OQW0oEwUSS4LQ9Kk0ulU3qNyxU&_nc_zt=23&_nc_ht=scontent-lhr8-2.xx&_nc_gid=49ZHclCs9LA-ZPCCq7wZUw&_nc_ss=7b2a8&oh=00_Af4L0-GGR1RSITT92daz4-Fnn3N_KmgjqdVvz_fA6wHMiw&oe=6A1523C6"
+                        alt="Assorted Meats" class="w-full h-full object-cover">
+                    <div class="gallery-overlay absolute inset-0 bg-brand-gold/10 flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 rounded-full bg-brand-gold/20 backdrop-blur-sm flex items-center justify-center">
+                            <i data-lucide="maximize-2" class="w-5 h-5 text-brand-gold"></i>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="reveal delay-400 gallery-item relative rounded-2xl overflow-hidden aspect-square cursor-pointer">
+                    <img src="https://scontent-lhr6-2.xx.fbcdn.net/v/t39.30808-6/486365291_1203403045125438_1096818334216103326_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeG5Sek_8Pc2EPSOEES8zu1G_VbmtjK2J_z9Vua2MrYn_FVDThhs7Jusd29LH696TVoWjHM0sA1ISLTAjwrtfUqY&_nc_ohc=BjLCpkxRAvsQ7kNvwGtfX2p&_nc_oc=Adr3sGWLamLiWoFyUzon1vWCXeF6zwoGrGT7H8JoNj5JibNmvfteXZ5qTRwMR8o77J0&_nc_zt=23&_nc_ht=scontent-lhr6-2.xx&_nc_gid=fhsC124yqe6Zla59LtE3UQ&_nc_ss=7b2a8&oh=00_Af7xV2sry3AAGzq4T4a7rRdpRN19Z6vha7F14WH7roQpsw&oe=6A1542AA"
+                        alt="Party Catering" class="w-full h-full object-cover">
+                    <div class="gallery-overlay absolute inset-0 bg-brand-gold/10 flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 rounded-full bg-brand-gold/20 backdrop-blur-sm flex items-center justify-center">
+                            <i data-lucide="maximize-2" class="w-5 h-5 text-brand-gold"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- Wide image -->
+                <div
+                    class="reveal delay-500 col-span-2 md:col-span-4 gallery-item relative rounded-2xl overflow-hidden aspect-[2/1] cursor-pointer">
+                    <img src="https://scontent-lhr6-2.xx.fbcdn.net/v/t39.30808-6/486575199_1202845175181225_1528231137415614250_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeE_jtAoglKkNBkn5Cw6WD54aNAI-eHMa11o0Aj54cxrXdgTDYHn7OKyBfkzbXmNE4k2bwwI0f3l8QyDx5zZFsoj&_nc_ohc=Iz7HAPBLjvUQ7kNvwEF39aw&_nc_oc=AdrftMr244cakaQh5SleGTyBsdLmIKUaHNVba7KjCoM57rLiGcdG-Vet0ThHQVyTZMQ&_nc_zt=23&_nc_ht=scontent-lhr6-2.xx&_nc_gid=ahYuUeucPfSJxOBHG0jpOw&_nc_ss=7b2a8&oh=00_Af6boS_mF86IxF3dhzH_FCo-Siz1RwCzwOboPRkgv1a23g&oe=6A15507F"
+                        alt="Luxury Dining" class="w-full h-full object-cover">
+                    <div class="gallery-overlay absolute inset-0 bg-brand-gold/10 flex items-center justify-center">
+                        <div
+                            class="w-12 h-12 rounded-full bg-brand-gold/20 backdrop-blur-sm flex items-center justify-center">
+                            <i data-lucide="maximize-2" class="w-5 h-5 text-brand-gold"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="relative py-20 sm:py-28 overflow-hidden">
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-brand-gold/3 blur-[150px]">
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header -->
+            <div class="text-center mb-14 reveal">
+                <span class="text-xs uppercase tracking-[0.2em] text-brand-gold font-medium">People Testify</span>
+                <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-brand-text mt-4 tracking-tight">
+                    Thousands <span class="text-gradient-gold">Praise Us</span></h2>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <!-- Testimonial 1 -->
+                <div class="reveal testimonial-card card-glass rounded-2xl p-6">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                    </div>
+                    <p class="text-sm text-brand-text/80 leading-relaxed mb-6">"This amala is incredibly smooth! The gbegiri is rich and creamy - I have ordered it twice in one week! This is how my grandmother used to cook it. Absolutely premium!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-gold/20 flex items-center justify-center">
+                            <span class="text-sm font-display font-bold text-brand-gold">AF</span>
+                        </div>
+                        <div>
+                            <div class="text-sm font-medium text-brand-text">Adeola Fashola</div>
+                            <div class="text-xs text-brand-muted">Lagos, Nigeria</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="reveal delay-200 testimonial-card card-glass rounded-2xl p-6">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                    </div>
+                    <p class="text-sm text-brand-text/80 leading-relaxed mb-6">"I booked them for my mother's 70th birthday - over 500 people attended and everyone praised the food! Professional team, punctual, and the taste? It will make you cry with joy!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-ewedu/20 flex items-center justify-center">
+                            <span class="text-sm font-display font-bold text-brand-ewedu-light">SA</span>
+                        </div>
+                        <div>
+                            <div class="text-sm font-medium text-brand-text">Segun Alade</div>
+                            <div class="text-xs text-brand-muted">Ikeja, Lagos</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="reveal delay-400 testimonial-card card-glass rounded-2xl p-6">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-brand-gold fill-brand-gold"></i>
+                    </div>
+                    <p class="text-sm text-brand-text/80 leading-relaxed mb-6">"Their training completely transformed my life! I now have my own restaurant in Abuja, and the business is thriving. The knowledge they taught me is pure treasure - absolutely authentic and invaluable!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-clay/20 flex items-center justify-center">
+                            <span class="text-sm font-display font-bold text-brand-gold-pale">CB</span>
+                        </div>
+                        <div>
+                            <div class="text-sm font-medium text-brand-text">Chidinma Bakare</div>
+                            <div class="text-xs text-brand-muted">Abuja, Nigeria</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training & Consultation Section -->
+    <section id="training" class="relative py-20 sm:py-28 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-deeper via-brand-brown/20 to-brand-deeper"></div>
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-brand-ewedu/3 blur-[150px]"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Content Side -->
+                <div class="reveal">
+                    <span class="text-xs uppercase tracking-[0.2em] text-brand-ewedu-light font-medium">Learn From
+                        Us</span>
+                    <h2
+                        class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-brand-text mt-4 mb-6 tracking-tight">
+                        Training &<br><span class="text-gradient-gold">Consultation</span>
+                    </h2>
+                    <p class="text-sm text-brand-muted leading-relaxed mb-8">
+                        Learn from our expert chefs how to prepare authentic dishes. We teach you recipes, business skills, and everything you need to start your restaurant or become a professional cook.
+                    </p>
+
+                    <!-- Training Options -->
+                    <div class="space-y-4 mb-10">
+                        <div
+                            class="card-glass rounded-xl p-5 flex items-start gap-4 group hover:border-brand-gold/20 transition-all duration-300 cursor-pointer">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-brand-gold/10 flex items-center justify-center flex-shrink-0 group-hover:bg-brand-gold/20 transition-colors">
+                                <i data-lucide="chef-hat" class="w-5 h-5 text-brand-gold"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-medium text-brand-text mb-1">Cooking Masterclass</div>
+                                <div class="text-xs text-brand-muted leading-relaxed">Learn how to cook amala, gbegiri, ewedu, and all the soups to perfection. We teach you the exact techniques that made us famous.</div>
+                            </div>
+                        </div>
+                        <div
+                            class="card-glass rounded-xl p-5 flex items-start gap-4 group hover:border-brand-gold/20 transition-all duration-300 cursor-pointer">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-brand-ewedu/10 flex items-center justify-center flex-shrink-0 group-hover:bg-brand-ewedu/20 transition-colors">
+                                <i data-lucide="store" class="w-5 h-5 text-brand-ewedu-light"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-medium text-brand-text mb-1">Buka Business Training</div>
+                                <div class="text-xs text-brand-muted leading-relaxed">We teach you everything - from setup to profitability! How to source quality ingredients affordably, price them correctly, attract customers, and succeed!</div>
+                            </div>
+                        </div>
+                        <div
+                            class="card-glass rounded-xl p-5 flex items-start gap-4 group hover:border-brand-gold/20 transition-all duration-300 cursor-pointer">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-brand-clay/10 flex items-center justify-center flex-shrink-0 group-hover:bg-brand-clay/20 transition-colors">
+                                <i data-lucide="users" class="w-5 h-5 text-brand-gold-pale"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-medium text-brand-text mb-1">One-on-One Talk</div>
+                                <div class="text-xs text-brand-muted leading-relaxed">We work with you personally - helping with your menu, kitchen setup, branding, and business growth strategies. Expert guidance every step of the way!</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#contact"
+                        class="btn-primary inline-flex items-center gap-2 text-brand-deeper font-semibold px-8 py-4 rounded-xl text-sm">
+                        <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                        Enrol Now
+                    </a>
+                </div>
+
+                <!-- Image Side -->
+                <div class="reveal-right relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <div class="rounded-2xl overflow-hidden aspect-[3/4]">
+                                <img src="https://scontent-lhr6-1.xx.fbcdn.net/v/t39.30808-6/486549303_1202845358514540_4957212227943587552_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHPUkwv8qoqQQd0aVPT_hGP3uvUuuWKbgne69S65YpuCTAtru4k8bdRktV4dh6fYIez9FPinbeKJmbSXlL35FdD&_nc_ohc=drsID3T6im4Q7kNvwGC9jur&_nc_oc=AdqfWD9dX7LWzfbg7niGGdhfLsancyH1ZxJDMxSjivZ7nPANZAhJy5FDDtynjsRvy48&_nc_zt=23&_nc_ht=scontent-lhr6-1.xx&_nc_gid=klCXQxBfqDjEjxCa1tfG4w&_nc_ss=7b2a8&oh=00_Af6eFP5CbKLVdXz_SvEZjZ9P-OuvOBkupJEt4B--HmUbKw&oe=6A154CDF"
+                                    alt="Training" class="w-full h-full object-cover">
+                            </div>
+                            <div class="card-glass rounded-xl p-4 text-center">
+                                <div class="text-2xl font-display font-bold text-brand-gold">500+</div>
+                                <div class="text-[10px] uppercase tracking-wider text-brand-muted">People We Teach
+                                </div>
+                            </div>
+                        </div>
+                        <div class="space-y-4 pt-8">
+                            <div class="card-glass rounded-xl p-4 text-center">
+                                <div class="text-2xl font-display font-bold text-brand-ewedu-light">98%</div>
+                                <div class="text-[10px] uppercase tracking-wider text-brand-muted">People Wey Succeed
+                                </div>
+                            </div>
+                            <div class="rounded-2xl overflow-hidden aspect-[3/4]">
+                                <img src="https://scontent-lhr8-1.xx.fbcdn.net/v/t39.30808-6/486635321_1201224815343261_458347661965233178_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFOSrpRHQ8XsLzMXLsGR5F6LQ9JWj6SGOktD0laPpIY6cUNHwHpxyet94o8TLUiryWYpOqAcAyXsnPI5j4FvCvA&_nc_ohc=tMpJAV-FmVEQ7kNvwHai5Ze&_nc_oc=AdrzeFgGmZpYCyoDRc7T5P8sdAIiduR5Mda7uf7gV1WRUNDu5CQUMMWGchaVhzeSSrY&_nc_zt=23&_nc_ht=scontent-lhr8-1.xx&_nc_gid=zKK0L9SLTWz8XVb3tCeAMg&_nc_ss=7b2a8&oh=00_Af5dl5R9JIc2G3cYb90-cBJGzA2Ttb3XtwVVS425nZtfWA&oe=6A152974"
+                                    alt="Kitchen Training" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Decorative -->
+                    <div
+                        class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-brand-gold/20 rounded-br-3xl">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section id="contact" class="relative py-20 sm:py-28 overflow-hidden">
+        <div class="absolute inset-0 pattern-dots opacity-20"></div>
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] rounded-full bg-brand-gold/5 blur-[150px]">
+        </div>
+        <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="reveal">
+                <span class="text-xs uppercase tracking-[0.2em] text-brand-gold font-medium">Contact Us Now</span>
+                <h2
+                    class="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-brand-text mt-4 mb-6 tracking-tight">
+                    Are You Ready<br><span class="text-gradient-gold">to Order?</span>
+                </h2>
+                <p class="text-sm sm:text-base text-brand-muted max-w-lg mx-auto leading-relaxed mb-10">
+                    Want amala? Planning an event? Looking to start a food business? Send us a message - we're here for you!
+                </p>
+            </div>
+
+            <!-- Contact Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
+                <a href="https://wa.me/2348090817018"
+                    class="reveal card-glass rounded-2xl p-6 text-center group hover:border-brand-gold/30 transition-all duration-300">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-green-500/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-green-500/20 transition-colors">
+                        <svg class="w-6 h-6 text-green-400" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                        </svg>
+                    </div>
+                    <div class="text-sm font-medium text-brand-text mb-1">WhatsApp</div>
+                    <div class="text-xs text-brand-muted">Fast Fast Reply</div>
+                </a>
+                <a href="https://www.instagram.com/amalatohsure/"
+                    class="reveal delay-200 card-glass rounded-2xl p-6 text-center group hover:border-brand-gold/30 transition-all duration-300">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-brand-gold/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-brand-gold/20 transition-colors">
+                        <i data-lucide="instagram" class="w-6 h-6 text-brand-gold"></i>
+                    </div>
+                    <div class="text-sm font-medium text-brand-text mb-1">Instagram</div>
+                    <div class="text-xs text-brand-muted">@amalatohsure</div>
+                </a>
+                <a href="https://www.facebook.com/amalatohsure"
+                    class="reveal delay-200 card-glass rounded-2xl p-6 text-center group hover:border-brand-gold/30 transition-all duration-300">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-brand-gold/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-brand-gold/20 transition-colors">
+                        <i data-lucide="instagram" class="w-6 h-6 text-brand-gold"></i>
+                    </div>
+                    <div class="text-sm font-medium text-brand-text mb-1">Facebook</div>
+                    <div class="text-xs text-brand-muted">@amalatohsure</div>
+                </a>
+                <a href="https://www.facebook.com/amalatohsure"
+                    class="reveal delay-200 card-glass rounded-2xl p-6 text-center group hover:border-brand-gold/30 transition-all duration-300">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-brand-gold/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-brand-gold/20 transition-colors">
+                        <i data-lucide="instagram" class="w-6 h-6 text-brand-gold"></i>
+                    </div>
+                    <div class="text-sm font-medium text-brand-text mb-1">Linkedin</div>
+                    <div class="text-xs text-brand-muted">@amalatohsure</div>
+                </a>
+                <a href="https://www.tiktok.com/@amalatohsure"
+                    class="reveal delay-200 card-glass rounded-2xl p-6 text-center group hover:border-brand-gold/30 transition-all duration-300">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-brand-gold/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-brand-gold/20 transition-colors">
+                        <i data-lucide="instagram" class="w-6 h-6 text-brand-gold"></i>
+                    </div>
+                    <div class="text-sm font-medium text-brand-text mb-1">Tiktok</div>
+                    <div class="text-xs text-brand-muted">@amalatohsure</div>
+                </a>
+                <a href="https://x.com/amalatohsure"
+                    class="reveal delay-200 card-glass rounded-2xl p-6 text-center group hover:border-brand-gold/30 transition-all duration-300">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-brand-gold/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-brand-gold/20 transition-colors">
+                        <i data-lucide="instagram" class="w-6 h-6 text-brand-gold"></i>
+                    </div>
+                    <div class="text-sm font-medium text-brand-text mb-1">X</div>
+                    <div class="text-xs font-base mb-1">(formerly known twitter)</div>
+                    <div class="text-xs text-brand-muted">@amalatohsure</div>
+                </a>
+            </div>
+
+            <!-- Big CTA -->
+            <div class="reveal">
+                <a href="https://wa.me/2348000000000"
+                    class="btn-primary inline-flex items-center gap-3 text-brand-deeper font-semibold px-10 py-5 rounded-2xl text-base sm:text-lg">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                    Chat on WhatsApp
+                </a>
+                <p class="text-xs text-brand-muted mt-4">Typically responds within 15 minutes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative overflow-hidden bg-[#050505]">
+
+        <!-- CINEMATIC BACKGROUND -->
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-deeper via-[#070707] to-black"></div>
+
+        <!-- ambient glow -->
+        <div
+            class="absolute top-[-200px] left-1/2 -translate-x-1/2 w-[700px] h-[700px] bg-brand-gold/10 blur-[180px] rounded-full">
+        </div>
+
+        <div
+            class="absolute bottom-[-100px] right-[-100px] w-[500px] h-[500px] bg-brand-gold/5 blur-[140px] rounded-full">
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-24">
+
+            <!-- MAIN FOOTER PANEL -->
+            <div class="grid lg:grid-cols-[380px_1fr] gap-6 items-stretch">
+
+                <!-- LEFT VISUAL PANEL -->
+                <div
+                    class="group relative overflow-hidden rounded-[2.5rem] min-h-[500px] bg-black border border-white/[0.05] shadow-[0_20px_80px_rgba(0,0,0,0.45)]">
+
+                    <!-- food image -->
+                    <img src="https://scontent-lhr6-1.xx.fbcdn.net/v/t39.30808-6/490880046_1221865863279156_4292115507307681206_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFctYAdTRbrkjwG0UrkRQBCCsRnkl00AvwKxGeSXTQC_BgQUHX5Lf6l5pINHmhIpOXOcx5yfpX1kXKJVykI8yIA&_nc_ohc=c36MKMM4wcYQ7kNvwHtC9ep&_nc_oc=AdrGQLx0Yz16czaWgdIJtZwy8k8ERmiC2uHyHxz1p60NHINdIKi_XefuL2Jlu5Uj26I&_nc_zt=23&_nc_ht=scontent-lhr6-1.xx&_nc_gid=dK7JWzZw-xNAI9EDgbotQg&_nc_ss=7b2a8&oh=00_Af7Svio1ne2a2MfFFf9lBWVizW4vk_DOn9otNWjUDYP3-w&oe=6A154174"
+                        class="absolute inset-0 w-full h-full object-cover scale-110 group-hover:scale-105 transition-transform duration-[3000ms]"
+                        alt="Food">
+
+                    <!-- dark overlay -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/10">
+                    </div>
+
+                    <!-- gold cinematic light -->
+                    <div
+                        class="absolute top-0 left-[-20%] w-[140%] h-full bg-gradient-to-r from-transparent via-brand-gold/20 to-transparent rotate-12 blur-[90px] opacity-70">
+                    </div>
+
+                    <!-- liquid glow -->
+                    <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-700">
+
+                        <div class="absolute -inset-[40%]
+                        bg-gradient-to-r
+                        from-transparent
+                        via-white/[0.15]
+                        to-transparent
+                        rotate-12
+                        blur-3xl
+                        translate-x-[-120%]
+                        group-hover:translate-x-[120%]
+                        transition-transform duration-[1800ms]
+                        ease-[cubic-bezier(0.16,1,0.3,1)]">
+                        </div>
+                    </div>
+
+                    <!-- floating logo -->
+                    <div class="absolute top-6 left-6">
+                        <div
+                            class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-white/[0.06] backdrop-blur-xl border border-white/[0.08] shadow-[0_10px_30px_rgba(0,0,0,0.35)]">
+
+                            <img src="https://scontent-lhr6-2.xx.fbcdn.net/v/t1.6435-9/52788193_286848965317176_2532380762888470528_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeGPvklFN0F_D4gGL9Mqnw8PlFh1pxm3--uUWHWnGbf76zhajsphk42wOB9OrtEY3DReosG5KWmkMIh3yb1R2vB4&_nc_ohc=2C6uII1_2TEQ7kNvwGI3XZ4&_nc_oc=AdrIDYr4dF3x_-E-9VL4ap7VQExM3W_CwTqzTkuHoXK7g8NduxEpPpb7l9ts3eTx2tY&_nc_zt=23&_nc_ht=scontent-lhr6-2.xx&_nc_gid=fG27AOWCbLP6mwNzRtjDFA&_nc_ss=7b2a8&oh=00_Af7--zjGDSHAODrbHpPP0zX08J1wEKEgPCVfppsBNf3cEQ&oe=6A368A92"
+                                alt="Amalatohsure Logo"
+                                class="w-9 h-9 rounded-xl object-cover ring-1 ring-brand-gold/20 group-hover:ring-brand-gold/50 transition-all duration-500 group-hover:scale-105">
+
+                            <span class="font-display text-white font-semibold tracking-wide">
+                                Amalatohsure
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- bottom content -->
+                    <div class="absolute bottom-0 left-0 right-0 p-8">
+
+                        <h3 class="font-display text-3xl leading-tight text-white max-w-[260px]">
+                            Excellent Nigerian food,
+                            <span class="text-brand-gold">prepared perfectly.</span>
+                        </h3>
+
+                        <p class="text-sm text-white/60 mt-4 max-w-[260px]">
+                            Pure authentic taste with excellent presentation and an unforgettable experience.
+                        </p>
+
+                        <!-- floating socials -->
+                        <div class="flex items-center gap-3 mt-8">
+
+                            <a href="#" class="w-11 h-11 rounded-2xl
+                            bg-white/[0.06]
+                            backdrop-blur-xl
+                            border border-white/[0.08]
+                            flex items-center justify-center
+                            hover:border-brand-gold/40
+                            hover:bg-brand-gold/[0.08]
+                            hover:shadow-[0_0_25px_rgba(212,175,55,0.25)]
+                            transition-all duration-300">
+
+                                <i data-lucide="instagram" class="w-4 h-4 text-white"></i>
+                            </a>
+
+                            <a href="#" class="w-11 h-11 rounded-2xl
+                            bg-white/[0.06]
+                            backdrop-blur-xl
+                            border border-white/[0.08]
+                            flex items-center justify-center
+                            hover:border-brand-gold/40
+                            hover:bg-brand-gold/[0.08]
+                            hover:shadow-[0_0_25px_rgba(212,175,55,0.25)]
+                            transition-all duration-300">
+
+                                <i data-lucide="facebook" class="w-4 h-4 text-white"></i>
+                            </a>
+
+                            <a href="#" class="w-11 h-11 rounded-2xl
+                            bg-white/[0.06]
+                            backdrop-blur-xl
+                            border border-white/[0.08]
+                            flex items-center justify-center
+                            hover:border-brand-gold/40
+                            hover:bg-brand-gold/[0.08]
+                            hover:shadow-[0_0_25px_rgba(212,175,55,0.25)]
+                            transition-all duration-300">
+
+                                <i data-lucide="twitter" class="w-4 h-4 text-white"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT CONTENT PANEL -->
+                <div
+                    class="group relative overflow-hidden rounded-[2.5rem] bg-white/[0.03] backdrop-blur-2xl border border-white/[0.05] shadow-[0_20px_80px_rgba(0,0,0,0.35)]">
+
+                    <!-- liquid distortion -->
+                    <div
+                        class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-700 pointer-events-none">
+
+                        <div
+                            class="absolute -inset-[40%] bg-gradient-to-r from-transparent via-white/[0.08] to-transparent rotate-12 blur-3xl translate-x-[-120%] group-hover:translate-x-[120%] transition-transform duration-[1800ms] ease-[cubic-bezier(0.16,1,0.3,1)]">
+                        </div>
+                    </div>
+ge 
+                    <div class="relative z-10 p-10 lg:p-14 h-full flex flex-col">
+
+                        <!-- TOP -->
+                        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-12">
+
+                            <!-- navigation -->
+                            <div>
+                                <div class="text-[11px] tracking-[0.35em] uppercase text-brand-gold mb-6">
+                                    Navigation
+                                </div>
+
+                                <div class="space-y-4">
+
+                                    <a href="#meals" class="block text-white/65 hover:text-brand-gold transition">
+                                        Meals
+                                    </a>
+
+                                    <a href="#catering" class="block text-white/65 hover:text-brand-gold transition">
+                                        Catering
+                                    </a>
+
+                                    <a href="#delivery" class="block text-white/65 hover:text-brand-gold transition">
+                                        Delivery
+                                    </a>
+
+                                    <a href="#gallery" class="block text-white/65 hover:text-brand-gold transition">
+                                        Gallery
+                                    </a>
+
+                                    <a href="#training" class="block text-white/65 hover:text-brand-gold transition">
+                                        Training
+                                    </a>
+
+                                </div>
+                            </div>
+
+                            <!-- services -->
+                            <div>
+                                <div class="text-[11px] tracking-[0.35em] uppercase text-brand-gold mb-6">
+                                    Services
+                                </div>
+
+                                <div class="space-y-4">
+
+                                    <a class="block text-white/65 hover:text-brand-gold transition">
+                                        Buka Dining
+                                    </a>
+
+                                    <a class="block text-white/65 hover:text-brand-gold transition">
+                                        Owambe Catering
+                                    </a>
+
+                                    <a class="block text-white/65 hover:text-brand-gold transition">
+                                        Home Delivery
+                                    </a>
+
+                                    <a class="block text-white/65 hover:text-brand-gold transition">
+                                        Consultation
+                                    </a>
+
+                                </div>
+                            </div>
+
+                            <!-- contact -->
+                            <div>
+                                <div class="text-[11px] tracking-[0.35em] uppercase text-brand-gold mb-6">
+                                    Contact
+                                </div>
+
+                                <div class="space-y-5 text-white/60">
+
+                                    <div class="flex gap-3">
+                                        <i data-lucide="map-pin" class="w-4 h-4 text-brand-gold mt-0.5"></i>
+                                        Lagos, Nigeria
+                                    </div>
+
+                                    <div class="flex gap-3">
+                                        <i data-lucide="phone" class="w-4 h-4 text-brand-gold mt-0.5"></i>
+                                        +234 800 AMALA
+                                    </div>
+
+                                    <div class="flex gap-3">
+                                        <i data-lucide="mail" class="w-4 h-4 text-brand-gold mt-0.5"></i>
+                                        hello@amalatohsure.com
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- spacer -->
+                        <div class="flex-1"></div>
+
+                        <!-- CTA -->
+                        <div class="mt-20">
+
+                            <p class="text-white/40 text-sm mb-2">
+                                Nigerian flavours, elevated.
+                            </p>
+
+                            <h3 class="text-3xl lg:text-4xl font-display text-white leading-tight max-w-[520px]">
+                                Experience premium traditional dining with
+                                <span class="text-brand-gold">
+                                    Amalatohsure.
+                                </span>
+                            </h3>
+
+                            <!-- subscribe / whatsapp -->
+                            <div class="mt-8 flex flex-col sm:flex-row gap-4">
+
+                                <div
+                                    class="flex items-center h-14 rounded-2xl bg-white border border-white/[0.08] overflow-hidden shadow-xl shadow-black/20 max-w-md w-full">
+
+                                    <input type="email" placeholder="Enter your email address"
+                                        class="flex-1 h-full bg-transparent px-5 text-sm text-black outline-none placeholder:text-black/40">
+
+                                    <button
+                                        class="h-[46px] px-6 mr-1 rounded-xl bg-black text-white text-sm font-medium hover:bg-brand-gold hover:text-black transition-all duration-300">
+                                        Subscribe
+                                    </button>
+
+                                </div>
+
+                                <a href="https://wa.me/2348090817018" class="h-14 px-7 rounded-2xl
+                                bg-brand-gold text-black
+                                font-semibold text-sm
+                                flex items-center justify-center
+                                hover:shadow-[0_0_30px_rgba(212,175,55,0.35)]
+                                transition-all duration-300">
+
+                                    Order Now
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- bottom -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mt-10 px-2 text-xs text-white/35">
+
+                <div>
+                    © 2026 Amalatohsure. All rights reserved.
+                </div>
+
+                <div class="flex items-center gap-2">
+                    Crafted by
+                    <span class="text-brand-gold/70">
+                        OBA
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/2348090817018"
+        class="whatsapp-float fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-green-500 flex items-center justify-center shadow-lg">
+        <svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+
+    <!-- Image Lightbox -->
+    <div id="lightbox"
+        class="fixed inset-0 z-[70] bg-brand-deeper/95 backdrop-blur-xl flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300">
+        <button id="lightbox-close"
+            class="absolute top-6 right-6 w-10 h-10 rounded-full bg-brand-warm/30 flex items-center justify-center text-brand-muted hover:text-brand-gold transition-colors">
+            <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[85vh] rounded-2xl object-contain">
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
